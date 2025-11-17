@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+    // "types": ["vite/client"],  <-- eliminar o comentar esta línea
+  },
+  "exclude": ["node_modules", "dist"],
+  "vueCompilerOptions": {
+    "globalTypesPath": "./node_modules/@vue/runtime-core/index.d.ts"
+  }
+}
